@@ -30,6 +30,7 @@ Legacy Windows Forms ClickOnce client that discovers local Call of Duty 2/4/WaW 
 ## CI/CD
 
 - GitHub Actions workflows in `.github/workflows/` for build-and-test, code quality, PR verification, deploy-prd, and dependabot automerge
+- PR Verify runs only on `opened`, `synchronize`, `reopened` and `ready_for_review`; it has no label-dependent behavior, so do not add `labeled`/`unlabeled` triggers (metadata changes would cancel in-flight builds and production plans through workflow concurrency)
 - Infrastructure: Terraform in `terraform/` with `azurerm` provider, OIDC auth, backend in Azure Storage
 - Terraform manages resource group and storage account for ClickOnce artifact hosting
 - Deploy-prd workflow runs terraform plan+apply on push to main and weekly schedule
