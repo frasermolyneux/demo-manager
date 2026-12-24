@@ -6,6 +6,8 @@ This file is the brief for the **GitHub Copilot coding agent** (and any other ag
 
 > Prefer `.github/copilot-instructions.md` for architecture, tech stack, and conventions — read it first. This file covers agent execution: commands, guardrails, and escalation.
 
+> Follow the [shared delivery workflow](https://github.com/frasermolyneux/.github/blob/main/docs/delivery-workflow.md) for cross-repository changes.
+
 ---
 
 ## Build, test, format
